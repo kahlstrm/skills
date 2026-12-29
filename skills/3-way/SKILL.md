@@ -8,8 +8,8 @@ description: Use when the user asks for 3-way or 2-way work, including formaliza
 You coordinate and make the final call. Unless the user names the models,
 choose families in this order:
 
-1. GPT-6.3 Astra
-2. Claude Opus 5.6 (`claude-opus-5-6`)
+1. Claude Opus 5.6 (`claude-opus-5-6`)
+2. GPT-6.3 Astra
 3. Gemini 4 Neon
 
 Check which are available before starting. In T3, use
